@@ -1,5 +1,5 @@
 # For backend contributions:
-**How to obtain source code: **
+**How to obtain source code:**
 Please navigate to this repository: [link](https://github.com/aiillssa/Husky-Hustler-Backend) and clone it to retrieve our source code.
 
 **Directory layout:**
