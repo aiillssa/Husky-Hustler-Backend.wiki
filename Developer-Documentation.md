@@ -32,4 +32,6 @@ Please put tests inside server.test.ts. Use httpMocks to create mock requests to
 
 **Building:**
 Make sure to run npm install before building to ensure node modules are up to date. Also make sure your node version is 20.18x. 
+You may have to run the following command if your machine does not recognize the type of jsonwebtoken:
+npm i --save-dev @types/jsonwebtoken
 
