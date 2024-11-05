@@ -22,7 +22,7 @@ Our directory follows a model view controller structure. All of the relevant dev
 Our database is hosted on Azure.
 
 **How to build:**
-[Work in progress, not sure how to build the application yet]
+Run `npm run build`.
 
 **How to test the software:**
 To test software, make sure to run `npm run test`. This will run tests written in server.test.ts. The tests will also run automatically when pushing branches to main.
