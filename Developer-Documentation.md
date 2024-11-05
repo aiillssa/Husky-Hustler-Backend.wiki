@@ -28,7 +28,7 @@ Run `npm run build`.
 To test software, make sure to run `npm run test`. This will run tests written in server.test.ts. The tests will also run automatically when pushing branches to main.
 
 **How to write tests:**
-Please put tests inside server.test.ts. Use httpMocks to create mock requests to test routes. Make sure to call `AppDataSource.destroy()` after writing tests to clear our input. Make sure each unit test is created using `it()`. Make sure the tests for a specific feature is created using `describte()`
+Please put tests inside server.test.ts. Use httpMocks to create mock requests to test routes. Make sure to call `AppDataSource.destroy()` after writing tests to clear input. Make sure each unit test is created using `it()`. Make sure the tests for a specific feature is created using `describe()`
 
 **Building:**
 Make sure to run npm install before building to ensure node modules are up to date. Also make sure your node version is 20.18x. 
