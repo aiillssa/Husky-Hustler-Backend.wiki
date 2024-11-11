@@ -107,7 +107,7 @@ This file is the setup of our Express server, specifying our database connection
 Our database is hosted on Azure.
 
 ### How to build:
-Run `npm run build`.
+Run `npm build`.
 
 ### How to test the software:
 To test software, make sure to run `npm run test`. This will run tests written in server.test.ts. The tests will also run automatically when pushing branches to main.
