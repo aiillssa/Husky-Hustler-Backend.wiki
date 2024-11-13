@@ -24,7 +24,7 @@ Our database is hosted on Azure.
 **How to build:**
 Run `npm run build`.
 
-**How to run: **
+**How to run:**
 Run `npm run dev`. The server will be on `http://localhost:8088`
 
 **How to test the software:**
