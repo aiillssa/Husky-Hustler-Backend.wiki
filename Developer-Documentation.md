@@ -24,6 +24,9 @@ Our database is hosted on Azure.
 **How to build:**
 Run `npm run build`.
 
+**How to run: **
+Run `npm run dev`. The server will be on `http://localhost:8088`
+
 **How to test the software:**
 To test software, make sure to run `npm run test`. This will run tests written in server.test.ts. The tests will also run automatically when pushing branches to main.
 
