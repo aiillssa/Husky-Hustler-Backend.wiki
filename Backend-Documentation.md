@@ -6,14 +6,14 @@ Please navigate to this repository: [link](https://github.com/aiillssa/Husky-Hus
 Our directory follows a model view controller structure. All of the relevant development directories are in the src directory.
 
 * Config:
-> This directory contains our configurations. It includes our CORS configurations, and our TypeORM DataSource connection. 
+> This directory contains our configurations. It includes our CORS configurations and our TypeORM DataSource connection.
 * Controller:
-> This directory contains controllers used to communicate with our database to receive and post data. We have 2 controllers for users and shops that support basic CRUD operations.
+> This directory contains controllers used to communicate with our database to receive and post data. We have 4 controllers for users and shops that support basic CRUD operations, blobs (for image storage), and google sign up / sign in.
 * Middleware
-> This directory contains our middleware. Currently, it consists mostly of validators we use to verify data sent from the frontend before we send it to our database.
+> This directory contains our middleware. Currently, it consists of validators we use to verify data sent from the frontend before we send it to our database as well as a prepareProducts middleware which validates products passed in.
 > We also have a logger to keep track of requests
 * Models
-> This directory contains our TypeORM entity classes. This defines our database schema.
+> This directory contains our TypeORM entity classes. This defines our database schema. A visual representation is provided in the architecture directory.
 * Routes
 > This directory has all of our relevant API routes for accessing/interacting with each resource.
 * Test
