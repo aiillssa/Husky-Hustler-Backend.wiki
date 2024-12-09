@@ -1,2 +1,0 @@
-The user manual for our application consists of information regarding how to interact and use our web application.
-Here is the link: https://github.com/aiillssa/Husky-Hustlers-Frontend/blob/main/User%20Documentation.pdf
